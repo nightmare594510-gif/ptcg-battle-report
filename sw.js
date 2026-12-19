@@ -1,5 +1,5 @@
 // PTCG 戰報 PWA service worker — bump VERSION to ship an update.
-const VERSION = "1.0.3";
+const VERSION = "1.0.4";
 const CACHE = "ptcg-battle-report-" + VERSION;
 const PRECACHE = [
   "./",
@@ -9,6 +9,7 @@ const PRECACHE = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./icons/apple-touch-icon.png",
+  "./assets/emblem-d.webp",
   "./assets/jf-openhuninn.woff2",
   "./assets/atlas-0.webp",
   "./assets/atlas-1.webp",
