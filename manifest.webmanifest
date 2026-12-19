@@ -1,6 +1,6 @@
 {
-  "name": "PTCG 對戰紀錄戰報生成器",
-  "short_name": "PTCG 戰報",
+  "name": "PTCG Tournament Results",
+  "short_name": "PTCG Tournament Results",
   "description": "記錄每局對手套牌、先攻後攻與勝敗，產生分享用戰報圖。可離線使用，紀錄存在自己的裝置。",
   "lang": "zh-Hant",
   "start_url": ".",
