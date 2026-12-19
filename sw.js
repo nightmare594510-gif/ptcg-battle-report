@@ -1,5 +1,5 @@
 // PTCG 戰報 PWA service worker — bump VERSION to ship an update.
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const CACHE = "ptcg-battle-report-" + VERSION;
 const PRECACHE = [
   "./",
