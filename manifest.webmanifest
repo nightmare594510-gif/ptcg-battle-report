@@ -1,0 +1,32 @@
+{
+  "name": "PTCG 對戰紀錄戰報生成器",
+  "short_name": "PTCG 戰報",
+  "description": "記錄每局對手套牌、先攻後攻與勝敗，產生分享用戰報圖。可離線使用，紀錄存在自己的裝置。",
+  "lang": "zh-Hant",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0b0b10",
+  "background_color": "#0b0b10",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
