@@ -1,5 +1,5 @@
 // PTCG Tournament Results PWA service worker — bump VERSION to ship an update.
-const VERSION = "1.0.6";
+const VERSION = "1.0.7";
 const CACHE = "ptcg-battle-report-" + VERSION;
 const PRECACHE = [
   "./",
