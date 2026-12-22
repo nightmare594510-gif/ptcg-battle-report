@@ -139,7 +139,7 @@
       @media (max-width:560px){.df-tr-grid{grid-template-columns:1fr}}
 
 
-      /* v1.3.0 contrast + pairing + note words */
+      /* v1.3.1 contrast + pairing + note words */
       section{border-color:#57503e !important;box-shadow:0 10px 26px rgba(0,0,0,.45)}
       .df-opp{border-color:#4a6584 !important}
       .df-note-words{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
@@ -241,9 +241,8 @@ function render(){var links=load(),box=document.getElementById("df-pair-divs");b
   row.innerHTML=html;
   var btns=document.createElement("div");btns.className="df-pair-btns";
   function btn(label,fn,cls){var b=document.createElement("button");b.type="button";b.textContent=label;if(cls)b.className=cls;b.onclick=fn;btns.appendChild(b);return b}
-  if(tid){btn("開啟配對頁",function(){openUrl("https://tcg.sfc-jpn.jp/tour.asp?tid="+tid)},"df-pair-main");
-   for(var r=1;r<=9;r++)(function(r){btn("R"+r,function(){openUrl("https://tcg.sfc-jpn.jp/tourround.asp?tid="+tid+"&kno="+r+"&znt=0")})})(r);
-   btn("Final rank",function(){openUrl("https://tcg.sfc-jpn.jp/tourround.asp?tid="+tid+"&kno=9999999&znt=1")});
+  if(tid){btn("開啟查詢頁",function(){openUrl("https://tcg.sfc-jpn.jp/tour.asp?tid="+tid)},"df-pair-main");
+   btn("最後成績",function(){openUrl("https://tcg.sfc-jpn.jp/tourround.asp?tid="+tid+"&kno=9999999&znt=1")});
    btn("只複製 ID",copyId);
    btn("清除",function(){var l=load();delete l[div];save(l);render();msg(div+"連結已清除。")});}
   btn("相機掃 QR",function(){scan(div)});
@@ -274,7 +273,7 @@ window.addEventListener("focus",fillTrainers);
 })();
 </script>
     <div id="root"></div>
-    <footer class="df-credit"><img src="assets/emblem-d.webp" alt="地方爸徽章" width="512" height="512" />地方霸爸戰隊 · LOCAL DADS · PTCG<div class="df-credit-sub">古月醬 製作 · 僅供個人非商業使用，請勿用於商業用途 · v1.3.0<div class="df-credit-sub">本工具不收集任何資料，紀錄僅保存在你的裝置</div></div></footer>
+    <footer class="df-credit"><img src="assets/emblem-d.webp" alt="地方爸徽章" width="512" height="512" />地方霸爸戰隊 · LOCAL DADS · PTCG<div class="df-credit-sub">古月醬 製作 · 僅供個人非商業使用，請勿用於商業用途 · v1.3.1<div class="df-credit-sub">本工具不收集任何資料，紀錄僅保存在你的裝置</div></div></footer>
     <script>
     // 地方霸爸戰隊 brand footer for the report canvas, called from the app
     // bundle with (ctx, margin, canvasWidth, dividerY, fontFamily, event).
